@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-16T13:19:55.397361+00:00",
-  "count": 645,
+  "generated": "2026-12-18T07:55:47.941215+00:00",
+  "count": 661,
   "courses": [
     {
       "id": 95008055,
@@ -104,6 +104,19 @@
         "minLon": 12.1758449,
         "maxLat": 58.0105049,
         "maxLon": 12.1955752
+      }
+    },
+    {
+      "id": 1595096588,
+      "osmType": "way",
+      "name": "Alfta-Edsbyns Golfklubb",
+      "lat": 61.32543375,
+      "lon": 16.034221549999998,
+      "bbox": {
+        "minLat": 61.322545,
+        "minLon": 16.0266324,
+        "maxLat": 61.3283225,
+        "maxLon": 16.0418107
       }
     },
     {
@@ -562,6 +575,19 @@
       }
     },
     {
+      "id": 1595102693,
+      "osmType": "way",
+      "name": "Björnhults Golfklubb",
+      "lat": 56.930901000000006,
+      "lon": 12.43462945,
+      "bbox": {
+        "minLat": 56.92305,
+        "minLon": 12.4225672,
+        "maxLat": 56.938752,
+        "maxLon": 12.4466917
+      }
+    },
+    {
       "id": 7924977,
       "osmType": "relation",
       "name": "Bleik Golfstrømbane",
@@ -754,6 +780,19 @@
         "minLon": 22.1032541,
         "maxLat": 62.3642583,
         "maxLon": 22.1298125
+      }
+    },
+    {
+      "id": 1595105767,
+      "osmType": "way",
+      "name": "Brastad Golfklubb",
+      "lat": 58.41114734999999,
+      "lon": 11.53366095,
+      "bbox": {
+        "minLat": 58.4091421,
+        "minLon": 11.5300205,
+        "maxLat": 58.4131526,
+        "maxLon": 11.5373014
       }
     },
     {
@@ -956,10 +995,10 @@
       "osmType": "way",
       "name": "Båstad Golfklubb",
       "lat": 56.4289202,
-      "lon": 12.7805315,
+      "lon": 12.786140450000001,
       "bbox": {
         "minLat": 56.4230489,
-        "minLon": 12.7619688,
+        "minLon": 12.7731867,
         "maxLat": 56.4347915,
         "maxLon": 12.7990942
       }
@@ -1485,6 +1524,19 @@
       }
     },
     {
+      "id": 1595108481,
+      "osmType": "way",
+      "name": "Falkenbergs Golfklubb",
+      "lat": 56.8943407,
+      "lon": 12.56396155,
+      "bbox": {
+        "minLat": 56.8897205,
+        "minLon": 12.5502194,
+        "maxLat": 56.8989609,
+        "maxLon": 12.5777037
+      }
+    },
+    {
       "id": 4580431,
       "osmType": "relation",
       "name": "Falköpings Golfklubb",
@@ -1586,6 +1638,19 @@
         "minLon": 15.0280951,
         "maxLat": 58.2010933,
         "maxLon": 15.035057
+      }
+    },
+    {
+      "id": 1595130816,
+      "osmType": "way",
+      "name": "Flens Golfklubb",
+      "lat": 59.0285357,
+      "lon": 16.5996725,
+      "bbox": {
+        "minLat": 59.0240881,
+        "minLon": 16.5827283,
+        "maxLat": 59.0329833,
+        "maxLon": 16.6166167
       }
     },
     {
@@ -2275,6 +2340,19 @@
         "minLon": 18.4652683,
         "maxLat": 57.2912704,
         "maxLon": 18.4791313
+      }
+    },
+    {
+      "id": 1595133475,
+      "osmType": "way",
+      "name": "Gunnarns Golfklubb",
+      "lat": 65.0063824,
+      "lon": 17.685943549999998,
+      "bbox": {
+        "minLat": 65.0045936,
+        "minLon": 17.6779609,
+        "maxLat": 65.0081712,
+        "maxLon": 17.6939262
       }
     },
     {
@@ -3435,6 +3513,19 @@
       }
     },
     {
+      "id": 1595134890,
+      "osmType": "way",
+      "name": "Kinda Golfklubb",
+      "lat": 57.98495185,
+      "lon": 15.5205241,
+      "bbox": {
+        "minLat": 57.9819823,
+        "minLon": 15.5147102,
+        "maxLat": 57.9879214,
+        "maxLon": 15.526338
+      }
+    },
+    {
       "id": 468446210,
       "osmType": "way",
       "name": "Kinds Golfklubb",
@@ -3445,6 +3536,19 @@
         "minLon": 13.1685954,
         "maxLat": 57.4683865,
         "maxLon": 13.1842385
+      }
+    },
+    {
+      "id": 1595136548,
+      "osmType": "way",
+      "name": "Kiruna Golfklubb",
+      "lat": 67.85812179999999,
+      "lon": 20.30872205,
+      "bbox": {
+        "minLat": 67.856159,
+        "minLon": 20.2983657,
+        "maxLat": 67.8600846,
+        "maxLon": 20.3190784
       }
     },
     {
@@ -5424,6 +5528,19 @@
       }
     },
     {
+      "id": 1595366264,
+      "osmType": "way",
+      "name": "Porjus Golfklubb",
+      "lat": 66.9606454,
+      "lon": 19.798840650000002,
+      "bbox": {
+        "minLat": 66.9546688,
+        "minLon": 19.7932777,
+        "maxLat": 66.966622,
+        "maxLon": 19.8044036
+      }
+    },
+    {
       "id": 308531404,
       "osmType": "way",
       "name": "Private Golf Course",
@@ -5603,6 +5720,19 @@
         "minLon": 18.766544,
         "maxLat": 59.8127772,
         "maxLon": 18.7999426
+      }
+    },
+    {
+      "id": 1595369470,
+      "osmType": "way",
+      "name": "Rossöns Golfklubb",
+      "lat": 63.91361535,
+      "lon": 16.3157387,
+      "bbox": {
+        "minLat": 63.9104338,
+        "minLon": 16.3060821,
+        "maxLat": 63.9167969,
+        "maxLon": 16.3253953
       }
     },
     {
@@ -6149,6 +6279,19 @@
         "minLon": 16.467989,
         "maxLat": 59.6545861,
         "maxLon": 16.4899314
+      }
+    },
+    {
+      "id": 1595377524,
+      "osmType": "way",
+      "name": "Skinnarebo Golf & Country Club",
+      "lat": 57.7098479,
+      "lon": 14.044694400000001,
+      "bbox": {
+        "minLat": 57.7046204,
+        "minLon": 14.0340564,
+        "maxLat": 57.7150754,
+        "maxLon": 14.0553324
       }
     },
     {
@@ -6737,6 +6880,19 @@
       }
     },
     {
+      "id": 1595378406,
+      "osmType": "way",
+      "name": "Sälenfjällens Golfklubb",
+      "lat": 61.1466655,
+      "lon": 13.29880715,
+      "bbox": {
+        "minLat": 61.1414934,
+        "minLon": 13.2896085,
+        "maxLat": 61.1518376,
+        "maxLon": 13.3080058
+      }
+    },
+    {
       "id": 4425575,
       "osmType": "relation",
       "name": "Särö Golf Club",
@@ -6838,6 +6994,19 @@
         "minLon": 14.5940459,
         "maxLat": 56.0458373,
         "maxLon": 14.615797
+      }
+    },
+    {
+      "id": 1595385861,
+      "osmType": "way",
+      "name": "Sönnertorps Golfklubb",
+      "lat": 56.426416700000004,
+      "lon": 12.76895545,
+      "bbox": {
+        "minLat": 56.4236355,
+        "minLon": 12.7630342,
+        "maxLat": 56.4291979,
+        "maxLon": 12.7748767
       }
     },
     {
@@ -7235,12 +7404,12 @@
       "osmType": "way",
       "name": "Troxhammar Golfklubb",
       "lat": 59.31559865,
-      "lon": 17.7619672,
+      "lon": 17.762119,
       "bbox": {
         "minLat": 59.3101003,
         "minLon": 17.7514112,
         "maxLat": 59.321097,
-        "maxLon": 17.7725232
+        "maxLon": 17.7728268
       }
     },
     {
@@ -7712,6 +7881,19 @@
       }
     },
     {
+      "id": 431490835,
+      "osmType": "way",
+      "name": "Visingsö Links Golfklubb",
+      "lat": 58.09592165,
+      "lon": 14.40715385,
+      "bbox": {
+        "minLat": 58.0938844,
+        "minLon": 14.4016167,
+        "maxLat": 58.0979589,
+        "maxLon": 14.412691
+      }
+    },
+    {
       "id": 545588575,
       "osmType": "way",
       "name": "Vreta Kloster golfklubb",
@@ -7839,6 +8021,19 @@
         "minLon": 22.259297,
         "maxLat": 63.142378,
         "maxLon": 22.2746381
+      }
+    },
+    {
+      "id": 23127066,
+      "osmType": "relation",
+      "name": "Wasa Golf",
+      "lat": 59.19099745,
+      "lon": 17.561579000000002,
+      "bbox": {
+        "minLat": 59.187374,
+        "minLon": 17.5517679,
+        "maxLat": 59.1946209,
+        "maxLon": 17.5713901
       }
     },
     {
@@ -8177,6 +8372,19 @@
         "minLon": 18.037528,
         "maxLat": 59.2921164,
         "maxLon": 18.0417529
+      }
+    },
+    {
+      "id": 1595388434,
+      "osmType": "way",
+      "name": "Åsele Golfklubb",
+      "lat": 64.15510420000001,
+      "lon": 17.2862306,
+      "bbox": {
+        "minLat": 64.150682,
+        "minLon": 17.2761309,
+        "maxLat": 64.1595264,
+        "maxLon": 17.2963303
       }
     },
     {
