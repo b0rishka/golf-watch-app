@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-18T07:55:47.941215+00:00",
-  "count": 661,
+  "generated": "2026-12-20T07:48:24.484592+00:00",
+  "count": 662,
   "courses": [
     {
       "id": 95008055,
@@ -2879,10 +2879,10 @@
       "id": 104815012,
       "osmType": "way",
       "name": "Hooks Golfklubb",
-      "lat": 57.54046255,
+      "lat": 57.54043365,
       "lon": 14.27943805,
       "bbox": {
-        "minLat": 57.5270344,
+        "minLat": 57.5269766,
         "minLon": 14.268559,
         "maxLat": 57.5538907,
         "maxLon": 14.2903171
@@ -8443,13 +8443,13 @@
       "id": 3507038,
       "osmType": "relation",
       "name": "Örebro City Golf & Country Club - Gustavsviks",
-      "lat": 59.24836425,
-      "lon": 15.2185789,
+      "lat": 59.24833865,
+      "lon": 15.2183333,
       "bbox": {
         "minLat": 59.2441668,
         "minLon": 15.1983328,
-        "maxLat": 59.2525617,
-        "maxLon": 15.238825
+        "maxLat": 59.2525105,
+        "maxLon": 15.2383338
       }
     },
     {
@@ -8515,6 +8515,19 @@
         "minLon": 18.9302203,
         "maxLat": 63.305458,
         "maxLon": 18.9515867
+      }
+    },
+    {
+      "id": 1595540991,
+      "osmType": "way",
+      "name": "Östad Golf",
+      "lat": 58.30888765,
+      "lon": 14.89164835,
+      "bbox": {
+        "minLat": 58.3042369,
+        "minLon": 14.8807377,
+        "maxLat": 58.3135384,
+        "maxLon": 14.902559
       }
     },
     {
