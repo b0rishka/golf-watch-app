@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-25T08:48:37.218308+00:00",
-  "count": 662,
+  "generated": "2026-12-26T08:25:25.433255+00:00",
+  "count": 664,
   "courses": [
     {
       "id": 95008055,
@@ -4683,6 +4683,19 @@
       }
     },
     {
+      "id": 1597513956,
+      "osmType": "way",
+      "name": "Midt-Troms Golfklubb",
+      "lat": 68.9931796,
+      "lon": 18.5179683,
+      "bbox": {
+        "minLat": 68.9886292,
+        "minLon": 18.5119416,
+        "maxLat": 68.99773,
+        "maxLon": 18.523995
+      }
+    },
+    {
       "id": 195776174,
       "osmType": "way",
       "name": "Midtsjællands Golfcenter",
@@ -6279,6 +6292,19 @@
         "minLon": 16.467989,
         "maxLat": 59.6545861,
         "maxLon": 16.4899314
+      }
+    },
+    {
+      "id": 1597518400,
+      "osmType": "way",
+      "name": "Ski Golfklubb",
+      "lat": 59.720692,
+      "lon": 10.920484949999999,
+      "bbox": {
+        "minLat": 59.7173235,
+        "minLon": 10.9145048,
+        "maxLat": 59.7240605,
+        "maxLon": 10.9264651
       }
     },
     {
